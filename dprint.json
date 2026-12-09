@@ -3,12 +3,11 @@
   "typescript": {
     "lineWidth": 160
   },
-  "exec": {
-    "cwd": "${configDir}",
-    "commands": [{
-      "command": "rustfmt --edition 2021 --config imports_granularity=item",
-      "exts": ["rs"]
-    }]
+  "rustfmt": {
+    "newline_style": "Unix",
+    "edition": "2024",
+    "max_width": 160,
+    "imports_granularity": "item"
   },
   "excludes": [
     "**/node_modules",
@@ -27,6 +26,6 @@
     "https://plugins.dprint.dev/json-0.19.4.wasm",
     "https://plugins.dprint.dev/toml-0.6.4.wasm",
     "https://plugins.dprint.dev/markdown-0.17.8.wasm",
-    "https://plugins.dprint.dev/exec-0.5.1.json@492414e39dea4dccc07b4af796d2f4efdb89e84bae2bd4e1e924c0cc050855bf"
+    "npm:@dprint/rustfmt@0.7.1"
   ]
 }
