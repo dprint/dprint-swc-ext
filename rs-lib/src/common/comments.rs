@@ -273,8 +273,8 @@ impl<'a> DoubleEndedIterator for CommentsIterator<'a> {
 #[cfg(test)]
 mod test {
   use super::*;
-  use crate::swc::common::comments::CommentKind;
   use crate::swc::common::DUMMY_SP;
+  use crate::swc::common::comments::CommentKind;
 
   fn comments(texts: &[&str]) -> Vec<Comment> {
     texts
